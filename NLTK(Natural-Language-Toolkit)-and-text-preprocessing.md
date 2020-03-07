@@ -17,6 +17,15 @@ The decision may be binary, whether to retrieve or reject, or it may involve est
 
 Often, the words that appear in documents and in queries have many structural variants. So before information retrieval from the documents, the data preprocessing techniques are applied on the target data set to reduce the size of the data which will eventually increase the effectiveness of the Information Retrieval System.
 
+### What are the steps for text-preprocessing?
+1. Begin by removing the html tags.
+2. Remove any punctuations or limited set of special characters like , or . or # etc.
+3. Check if the word is made up of english letters and is not alpha-numeric.
+4. Check to see if the length of the word is greater than 2 (as it was researched that there is no adjective in 2-letters).
+5. Convert the word to lowercase.
+6. Remove Stopwords.
+7. Finally Snowball Stemming the word (it was obsereved to be better than Porter Stemming.
+
 ### What is tokenization?
 It is the process of breaking a stream of text into words, phrases, symbols, or other meaningful elements called tokens. It is to figure out words in a sentence. The list of tokens becomes input for further processing such as parsing or text mining.
 
