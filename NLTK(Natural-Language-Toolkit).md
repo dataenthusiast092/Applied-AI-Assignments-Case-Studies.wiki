@@ -8,7 +8,7 @@ You can access the corpus, process strings, collocation discovery(t-test, chi-sq
 Lexical analysis, lexing or tokenization is the process of converting a sequence of characters into a sequence of tokens. Tokens are strings with an assigned and an identified meaning. A program that performs lexical analysis may be termed a lexer, tokenizer.
 
 ### What are the various text preprocessing techniques?
-Tokenization, Stop word removal and Stemming.
+Tokenization, Stop word removal, Lemmatization and Stemming.
 
 ### What is the idea behind text preprocessing?
 In order to retrieve useful information from a corpora of text, we do text preprocessing. So, we need to decide which documents in a collection should be retrieved to satisfy a user's need for information. A user has a query, which contain one or more search term, plus some additional information, like weight associated with that word. Hence the retrieval decision is made by comparing the terms of the query with the index terms(important words) appearing in the document itself. 
