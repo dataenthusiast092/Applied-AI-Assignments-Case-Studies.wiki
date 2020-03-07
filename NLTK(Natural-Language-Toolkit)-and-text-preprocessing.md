@@ -39,4 +39,7 @@ Stop words are those which re-occur very frequently and are meaningless as they 
 
 Some examples of stop words are: and, are, this, [etc](https://gist.github.com/sebleier/554280). They are not useful in classification of documents, so they must be removed.
 
+### What is meant by Lemmatization?
+Lemmatisation is the algorithmic process of determining the lemma of a word based on its intended meaning. Lemmatization depends on correctly identifying the intended part of speech and meaning of a word in a sentence, as well as within the larger context surrounding that sentence, such as neighboring sentences or even an entire document. 
+
 ### What are the challenges in Tokenization?
