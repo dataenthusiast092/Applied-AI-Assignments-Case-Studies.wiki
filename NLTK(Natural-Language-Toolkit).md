@@ -4,3 +4,15 @@ It stands for [Natural Language Toolkit](https://www.nltk.org/). Textbook for Py
 ### What tasks can be done with nltk?
 You can access the corpus, process strings, collocation discovery(t-test, chi-squared, point wise mutual information), Part of speech tagging, classification, chunking, parsing, semantic interpretation, evaluation metrics, probability and estimation.
 
+### What is lexical analysis?
+Lexical analysis, lexing or tokenization is the process of converting a sequence of characters into a sequence of tokens. Tokens are strings with an assigned and an identified meaning. A program that performs lexical analysis may be termed a lexer, tokenizer.
+
+### What are the various text preprocessing techniques?
+Tokenization, Stop word removal and Stemming.
+
+### What is the idea behind text preprocessing?
+In order to retrieve useful information from a corpora of text, we do text preprocessing. So, we need to decide which documents in a collection should be retrieved to satisfy a user's need for information. A user has a query, which contain one or more search term, plus some additional information, like weight associated with that word. Hence the retrieval decision is made by comparing the terms of the query with the index terms(important words) appearing in the document itself. 
+
+The decision may be binary, whether to retrieve or reject, or it may involve estimating the degree of relevance that the document has to the query.
+
+Often, the words that appear in documents and in queries have many structural variants. So before information retrieval from the documents, the data preprocessing techniques are applied on the target data set to reduce the size of the data which will eventually increase the effectiveness of the Information Retrieval System.
