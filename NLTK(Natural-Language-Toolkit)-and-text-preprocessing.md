@@ -25,6 +25,7 @@ Often, the words that appear in documents and in queries have many structural va
 5. Convert the word to lowercase.
 6. Remove Stopwords.
 7. Finally Snowball Stemming the word (it was obsereved to be better than Porter Stemming.
+[Follow the complete steps here](https://github.com/dataenthusiast092/instruction-notebooks/blob/master/Amazon%20Fine%20Food%20Reviews%20Analysis.ipynb)
 
 ### What is tokenization?
 It is the process of breaking a stream of text into words, phrases, symbols, or other meaningful elements called tokens. It is to figure out words in a sentence. The list of tokens becomes input for further processing such as parsing or text mining.
