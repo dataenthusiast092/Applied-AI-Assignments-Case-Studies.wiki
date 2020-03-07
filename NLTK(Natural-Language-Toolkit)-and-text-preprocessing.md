@@ -17,7 +17,16 @@ The decision may be binary, whether to retrieve or reject, or it may involve est
 
 Often, the words that appear in documents and in queries have many structural variants. So before information retrieval from the documents, the data preprocessing techniques are applied on the target data set to reduce the size of the data which will eventually increase the effectiveness of the Information Retrieval System.
 
+### What is tokenization?
+It is the process of breaking a stream of text into words, phrases, symbols, or other meaningful elements called tokens. It is to figure out words in a sentence. The list of tokens becomes input for further processing such as parsing or text mining.
+
+The main use of tokenization is identifying the meaningful keywords.
+
+It is useful both in linguistics and computer science where it forms part of lexical analysis. 
+
 ### What are stop words and why we remove it from the text?
-Stop words are those which re-occur very frequently and are meaningless as they are used to join words together in a sentence. Since they don't contribute to the context or content of textual documents, their presence in text mining presents an obstacle in understanding the content of the documents. 
+Stop words are those which re-occur very frequently and are meaningless as they are used to join words together in a sentence. Since they don't contribute to the context or content of textual documents, their presence in text mining presents an obstacle in understanding the content of the documents. Some of the category of stop words are: numbers, date formats and most common words like preposition, articles and pro-nouns, which can be eliminated. 
 
 Some examples of stop words are: and, are, this, [etc](https://gist.github.com/sebleier/554280). They are not useful in classification of documents, so they must be removed.
+
+### What are the challenges in Tokenization?
