@@ -44,4 +44,7 @@ Lemmatisation is the algorithmic process of determining the lemma of a word base
 
 For eg: beautiful and beautifully are lemmatised to beautiful and beautifully respectively without changing the meaning of the words. But, good, better and best are lemmatised to good since all the words have similar meaning.
 
-### What are the challenges in Tokenization?
+### What is meant by stemming?
+Stemming is a process of reducing words to its root form even if the root has no dictionary meaning. 
+
+For eg: beautiful and beautifully will be stemmed to beauti which has no meaning in English dictionary.(Every term is reduced to the root term)
