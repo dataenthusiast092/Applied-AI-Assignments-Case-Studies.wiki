@@ -1,5 +1,3 @@
-# Introduction
-
 As a part of completing the coursework prescribed by the [Applied-AI-Course](https://www.appliedaicourse.com/), I have compiled all the latest work submitted by me on the Baymax classroom.
 
 
