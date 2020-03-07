@@ -48,3 +48,22 @@ For eg: beautiful and beautifully are lemmatised to beautiful and beautifully re
 Stemming is a process of reducing words to its root form even if the root has no dictionary meaning. 
 
 For eg: beautiful and beautifully will be stemmed to beauti which has no meaning in English dictionary.(Every term is reduced to the root term)
+
+### What will be the lemmatised word for tasty and tasteless?
+```
+nltk.download('wordnet')
+lemmatizer = WordNetLemmatizer()
+
+print(lemmatizer.lemmatize("tasty"))
+tasty
+print(lemmatizer.lemmatize("tasteless"))
+tasteless 
+```
+
+### What will be the lemmatised word for studies and studying?
+```
+print(lemmatizer.lemmatize("studies"))
+study
+print(lemmatizer.lemmatize("studying"))
+studying 
+```
