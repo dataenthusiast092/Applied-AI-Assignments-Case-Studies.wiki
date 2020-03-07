@@ -16,3 +16,8 @@ In order to retrieve useful information from a corpora of text, we do text prepr
 The decision may be binary, whether to retrieve or reject, or it may involve estimating the degree of relevance that the document has to the query.
 
 Often, the words that appear in documents and in queries have many structural variants. So before information retrieval from the documents, the data preprocessing techniques are applied on the target data set to reduce the size of the data which will eventually increase the effectiveness of the Information Retrieval System.
+
+### What are stop words and why we remove it from the text?
+Stop words are those which re-occur very frequently and are meaningless as they are used to join words together in a sentence. Since they don't contribute to the context or content of textual documents, their presence in text mining presents an obstacle in understanding the content of the documents. 
+
+Some examples of stop words are: and, are, this, [etc](https://gist.github.com/sebleier/554280). They are not useful in classification of documents, so they must be removed.
