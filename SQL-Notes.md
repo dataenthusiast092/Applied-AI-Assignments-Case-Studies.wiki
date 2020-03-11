@@ -73,11 +73,9 @@ website search filters
 SELECT name,year,rankscore FROM movies WHERE rankscore>9 AND year>2000;
 SELECT name,year,rankscore FROM movies WHERE NOT year<=2000 LIMIT 20;
 SELECT name,year,rankscore FROM movies WHERE rankscore>9 OR year>2007;
-```
-```
 SELECT name,year,rankscore FROM movies WHERE year BETWEEN 1999 AND 2000;
 ```
-#### inclusive: year>=1999 and year<=2000
+### inclusive: year>=1999 and year<=2000
 ```
 SELECT name,year,rankscore FROM movies WHERE year BETWEEN 2000 AND 1999;
 ```
@@ -118,7 +116,7 @@ SELECT MAX(year) FROM movies;
 SELECT COUNT(*) FROM movies;
 SELECT COUNT(*) FROM movies where year>2000;
 SELECT COUNT(year) FROM movies;
-``
+```
 
 ### GROUP-BY
 
