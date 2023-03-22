@@ -10,7 +10,7 @@ result-set: a set of rows that form the result of a query along with column-name
 SELECT name,year FROM movies; 
 SELECT rankscore,name FROM movies;
 ```
-row order same as the one in the table
+row order same as the one in the table, in case of (*) or order in SELECT query.
 
 ### LIMIT:
 ```
